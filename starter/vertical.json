@@ -1,0 +1,343 @@
+{
+  "mica": 1,
+  "name": "Before Sunrise",
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "background": "#151215",
+  "tracks": [
+    {
+      "id": "music",
+      "name": "Music",
+      "clips": [
+        {
+          "type": "audio",
+          "name": "Horizon",
+          "src": "media/Horizon.wav",
+          "duration": 12,
+          "fadeIn": 0.4,
+          "fadeOut": 1,
+          "volume": 0.72
+        }
+      ]
+    },
+    {
+      "id": "footage",
+      "name": "Footage",
+      "clips": [
+        {
+          "id": "scene0",
+          "name": "Snowline",
+          "type": "image",
+          "src": "media/09 - Snowline.jpg",
+          "start": 0,
+          "duration": 3,
+          "focusX": 0.47,
+          "vignette": 0.54,
+          "contrast": 0.07,
+          "brightness": -0.08,
+          "keys": {
+            "scale": [
+              {
+                "v": 1,
+                "t": 0
+              },
+              {
+                "v": 1.11,
+                "t": 3,
+                "ease": "linear"
+              }
+            ]
+          }
+        },
+        {
+          "id": "scene1",
+          "name": "First light",
+          "type": "image",
+          "src": "media/02 - First light.jpg",
+          "start": 3,
+          "duration": 3,
+          "focusX": 0.6,
+          "vignette": 0.54,
+          "contrast": 0.07,
+          "brightness": -0.08,
+          "keys": {
+            "scale": [
+              {
+                "v": 1.11,
+                "t": 0
+              },
+              {
+                "v": 1,
+                "t": 3,
+                "ease": "linear"
+              }
+            ]
+          },
+          "transition": {
+            "type": "diagonal",
+            "duration": 0.48,
+            "ease": "inOut"
+          }
+        },
+        {
+          "id": "scene2",
+          "name": "Still water",
+          "type": "image",
+          "src": "media/04 - Still water.jpg",
+          "start": 6,
+          "duration": 3,
+          "focusX": 0.72,
+          "vignette": 0.54,
+          "contrast": 0.07,
+          "brightness": -0.08,
+          "keys": {
+            "scale": [
+              {
+                "v": 1,
+                "t": 0
+              },
+              {
+                "v": 1.11,
+                "t": 3,
+                "ease": "linear"
+              }
+            ]
+          },
+          "transition": {
+            "type": "iris",
+            "duration": 0.48,
+            "ease": "inOut"
+          }
+        },
+        {
+          "id": "scene3",
+          "name": "Base camp",
+          "type": "image",
+          "src": "media/05 - Base camp.jpg",
+          "start": 9,
+          "duration": 3,
+          "focusX": 0.45,
+          "vignette": 0.54,
+          "contrast": 0.07,
+          "brightness": -0.08,
+          "keys": {
+            "scale": [
+              {
+                "v": 1.11,
+                "t": 0
+              },
+              {
+                "v": 1,
+                "t": 3,
+                "ease": "linear"
+              }
+            ]
+          },
+          "transition": {
+            "type": "fade",
+            "duration": 0.48,
+            "ease": "inOut"
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.69
+          }
+        }
+      ]
+    },
+    {
+      "id": "captions",
+      "name": "Captions",
+      "clips": [
+        {
+          "name": "We left before sunrise",
+          "type": "captions",
+          "duration": 3,
+          "start": 0,
+          "style": "pulse",
+          "y": "71%",
+          "font": "Arial Black",
+          "size": 48,
+          "maxWords": 4,
+          "words": [
+            {
+              "w": "We",
+              "t": 0.45,
+              "d": 0.53
+            },
+            {
+              "w": "left",
+              "t": 1,
+              "d": 0.53
+            },
+            {
+              "w": "before",
+              "t": 1.55,
+              "d": 0.53
+            },
+            {
+              "w": "sunrise",
+              "t": 2.1,
+              "d": 0.53
+            }
+          ]
+        },
+        {
+          "name": "Above the last switchback",
+          "type": "captions",
+          "duration": 3,
+          "start": 3,
+          "style": "neon",
+          "y": "71%",
+          "font": "Impact",
+          "size": 48,
+          "maxWords": 4,
+          "words": [
+            {
+              "w": "Above",
+              "t": 0.45,
+              "d": 0.53
+            },
+            {
+              "w": "the",
+              "t": 1,
+              "d": 0.53
+            },
+            {
+              "w": "last",
+              "t": 1.55,
+              "d": 0.53
+            },
+            {
+              "w": "switchback",
+              "t": 2.1,
+              "d": 0.53
+            }
+          ]
+        },
+        {
+          "name": "The lake turned silver",
+          "type": "captions",
+          "duration": 3,
+          "start": 6,
+          "style": "film",
+          "y": "71%",
+          "font": "Georgia",
+          "size": 54,
+          "maxWords": 4,
+          "words": [
+            {
+              "w": "The",
+              "t": 0.45,
+              "d": 0.53
+            },
+            {
+              "w": "lake",
+              "t": 1,
+              "d": 0.53
+            },
+            {
+              "w": "turned",
+              "t": 1.55,
+              "d": 0.53
+            },
+            {
+              "w": "silver",
+              "t": 2.1,
+              "d": 0.53
+            }
+          ]
+        },
+        {
+          "name": "So we stayed awhile",
+          "type": "captions",
+          "duration": 3,
+          "start": 9,
+          "style": "karaoke",
+          "y": "71%",
+          "font": "Segoe UI",
+          "size": 48,
+          "maxWords": 4,
+          "words": [
+            {
+              "w": "So",
+              "t": 0.45,
+              "d": 0.53
+            },
+            {
+              "w": "we",
+              "t": 1,
+              "d": 0.53
+            },
+            {
+              "w": "stayed",
+              "t": 1.55,
+              "d": 0.53
+            },
+            {
+              "w": "awhile",
+              "t": 2.1,
+              "d": 0.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "name": "Field notes",
+      "clips": [
+        {
+          "type": "text",
+          "text": "FIELD NOTES     /     08",
+          "font": "Arial",
+          "weight": 700,
+          "size": 18,
+          "tracking": 0.14,
+          "fill": "#fff9ed",
+          "y": "10%",
+          "duration": 12,
+          "enter": {
+            "type": "fade"
+          },
+          "exit": {
+            "type": "fade"
+          }
+        },
+        {
+          "type": "shape",
+          "shape": "rect",
+          "w": 460,
+          "h": 3,
+          "y": "88%",
+          "fill": "#ffffff58",
+          "duration": 12
+        },
+        {
+          "type": "shape",
+          "shape": "rect",
+          "x": 130,
+          "anchor": "left",
+          "y": "88%",
+          "fill": "#ffffff",
+          "duration": 12,
+          "h": 3,
+          "keys": {
+            "w": [
+              {
+                "v": 1,
+                "t": 0
+              },
+              {
+                "v": 460,
+                "t": 12,
+                "ease": "linear"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

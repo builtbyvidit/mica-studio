@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="mica-token" content="__SESSION__" />
+    <title>Mica Studio</title>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/icons.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header id="top">
+      <div class="brand"><img src="/favicon.ico" alt="" />Mica</div>
+      <i></i>
+      <button id="projects" title="Open project menu">
+        <b data-icon="FolderOpen"></b><strong id="projectName">Studio</strong
+        ><b data-icon="ChevronDown"></b>
+      </button>
+      <span id="saved" class="muted"><b data-icon="CheckCheck"></b> Saved</span>
+      <div class="spacer"></div>
+      <div id="modes">
+        <button id="editView" class="current"><b data-icon="Film"></b>Edit</button
+        ><button id="motionView"><b data-icon="Component"></b>Motion</button
+        ><button id="gradeView"><b data-icon="Palette"></b>Color</button>
+      </div>
+      <div class="spacer"></div>
+      <button id="findAction" title="Find command (Ctrl+K)">
+        <b data-icon="Search"></b><kbd>Ctrl K</kbd>
+      </button>
+      <button id="undo" title="Undo (Ctrl Z)" data-icon="Undo2"></button
+      ><button id="redo" title="Redo (Ctrl Y)" data-icon="Redo2"></button><i></i>
+      <button id="keys" title="Keyboard shortcuts (?)" data-icon="Keyboard"></button>
+      <button
+        id="showSide"
+        title="Show or hide assistant and properties"
+        data-icon="PanelRight"
+      ></button>
+      <button class="primary" id="export"><b data-icon="Upload"></b> Export</button>
+    </header>
+    <main>
+      <nav id="rail"></nav>
+      <aside id="bin">
+        <div id="binHead" class="flex"></div>
+        <section id="library"></section>
+      </aside>
+      <section id="stage">
+        <div class="toolbar">
+          <button id="format">
+            <b data-icon="RectangleHorizontal"></b><span>16:9</span><b data-icon="ChevronDown"></b>
+          </button>
+          <div class="spacer"></div>
+          <span id="canvasInfo"></span>
+          <button id="guide" title="Safe area guides" data-icon="Scan"></button>
+          <select id="quality" title="Preview resolution">
+            <option value="0">Fit</option>
+            <option value="480">Eco</option>
+            <option value="1280">HD</option>
+          </select>
+        </div>
+        <div id="workspace">
+          <div id="screen">
+            <canvas id="preview" width="960" height="540"></canvas>
+            <div id="guides" hidden></div>
+          </div>
+        </div>
+        <div id="transport">
+          <div class="time"><span id="position">00:00.00</span><span id="total"></span></div>
+          <div class="flex">
+            <button title="Previous cut" id="prev" data-icon="SkipBack"></button>
+            <button title="Play (Space)" id="play" data-icon="Play"></button
+            ><button title="Next cut" id="next" data-icon="SkipForward"></button>
+          </div>
+          <div class="flex end">
+            <button title="Loop playback" id="repeat" data-icon="Repeat"></button
+            ><button id="sound" title="Toggle audio" data-icon="Volume2"></button
+            ><button title="Fullscreen preview" id="full" data-icon="Maximize"></button>
+          </div>
+        </div>
+      </section>
+      <aside id="side">
+        <div id="tabs">
+          <button id="assistTab" class="active"><b data-icon="Sparkles"></b>Mica AI</button
+          ><button id="inspectTab"><b data-icon="SlidersHorizontal"></b>Properties</button>
+        </div>
+        <section id="assistant">
+          <div id="conversation"></div>
+          <div id="composer">
+            <textarea id="prompt" placeholder="Describe an edit…" rows="2" maxlength="4000"></textarea>
+            <div class="flex">
+              <b data-icon="Bot"></b
+              ><select id="agent" title="Editing engine"></select>
+              <div class="spacer"></div>
+              <button class="primary" title="Send (Enter)" id="send" data-icon="ArrowUp"></button>
+            </div>
+          </div>
+        </section>
+        <section id="inspector" hidden></section>
+      </aside>
+    </main>
+    <footer id="timeline">
+      <div id="trackGrip" title="Drag to resize timeline"></div>
+      <div class="toolbar" id="tools"></div>
+      <div id="scroll"><div id="lanes"></div></div>
+    </footer>
+    <input
+      type="file"
+      id="import"
+      hidden
+      multiple
+      accept="audio/*,video/*,image/png,image/jpeg,image/webp,image/gif"
+    />
+    <input type="file" id="subs" hidden accept=".srt,.vtt,.json" /><input
+      type="file"
+      id="projectFile"
+      hidden
+      accept=".json"
+    />
+    <div id="drop" hidden>Drop media to import</div>
+    <div id="notice" role="status" hidden></div>
+    <dialog id="dialog"></dialog>
+  </body>
+</html>

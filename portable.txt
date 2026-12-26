@@ -1,0 +1,1 @@
+Mica Studio 0.3 uses the data folder beside this file. Keep this marker beside mica.exe for portable use. MICA_HOME overrides the location.

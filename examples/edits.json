@@ -1,0 +1,12 @@
+[
+  {
+    "op": "set",
+    "id": "shot1",
+    "props": {
+      "temperature": -0.26,
+      "contrast": 0.12,
+      "saturation": -0.15,
+      "vignette": 0.2
+    }
+  }
+]

@@ -1,0 +1,4 @@
+[mcp_servers.mica]
+command = 'C:\Mica\mica.exe'
+args = ["mcp", "--live"]
+tool_timeout_sec = 600

@@ -1,0 +1,538 @@
+{
+  "mica": 1,
+  "name": "Orbital",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "background": "#08091a",
+  "tracks": [
+    {
+      "name": "Glass",
+      "id": "l0",
+      "clips": [
+        {
+          "type": "audio",
+          "id": "score",
+          "src": "media/Glass.wav",
+          "duration": 8,
+          "volume": 0.6,
+          "fadeOut": 1
+        }
+      ]
+    },
+    {
+      "name": "Gradient",
+      "id": "l1",
+      "clips": [
+        {
+          "id": "art0-1",
+          "start": 0,
+          "duration": 3,
+          "type": "shape",
+          "shape": "rect",
+          "name": "Atmosphere 1",
+          "w": "100%",
+          "h": "100%",
+          "fill": "radial(#251a46, #070814)"
+        },
+        {
+          "id": "art1-1",
+          "start": 3,
+          "duration": 2.5,
+          "type": "shape",
+          "shape": "rect",
+          "name": "Atmosphere 2",
+          "w": "100%",
+          "h": "100%",
+          "fill": "radial(#113f45, #030f21)",
+          "matte": 4,
+          "transition": {
+            "type": "matte",
+            "duration": 0.56,
+            "ease": "out"
+          },
+          "feather": 0.095
+        },
+        {
+          "id": "art2-1",
+          "start": 5.5,
+          "duration": 2.5,
+          "type": "shape",
+          "shape": "rect",
+          "name": "Atmosphere 3",
+          "w": "100%",
+          "h": "100%",
+          "fill": "radial(#4a193f, #110822)",
+          "matte": 65,
+          "transition": {
+            "type": "matte",
+            "duration": 0.56,
+            "ease": "out"
+          },
+          "feather": 0.095
+        }
+      ]
+    },
+    {
+      "name": "Orbit",
+      "id": "l2",
+      "clips": [
+        {
+          "id": "art0-2",
+          "start": 0,
+          "duration": 3,
+          "type": "shape",
+          "shape": "ellipse",
+          "name": "Path",
+          "fill": "transparent",
+          "stroke": "#b6acff70",
+          "strokeWidth": 2,
+          "x": 947,
+          "y": 354,
+          "w": 595,
+          "h": 351,
+          "keys": {
+            "rotation": [
+              {
+                "t": 0,
+                "v": -55
+              },
+              {
+                "t": 3,
+                "v": 22,
+                "ease": "linear"
+              }
+            ]
+          },
+          "enter": {
+            "type": "rise",
+            "duration": 0.36
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.22
+          }
+        },
+        {
+          "id": "art1-2",
+          "start": 3,
+          "duration": 2.5,
+          "type": "shape",
+          "shape": "ellipse",
+          "name": "Path",
+          "fill": "transparent",
+          "stroke": "#6dffdc70",
+          "strokeWidth": 2,
+          "x": 309,
+          "y": 354,
+          "w": 595,
+          "h": 351,
+          "keys": {
+            "rotation": [
+              {
+                "t": 0,
+                "v": 15
+              },
+              {
+                "t": 2.5,
+                "v": 70,
+                "ease": "linear"
+              }
+            ]
+          },
+          "enter": {
+            "type": "rise",
+            "duration": 0.36
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.22
+          }
+        },
+        {
+          "id": "art2-2",
+          "start": 5.5,
+          "duration": 2.5,
+          "type": "shape",
+          "shape": "ellipse",
+          "name": "Path",
+          "fill": "transparent",
+          "stroke": "#ffa38470",
+          "strokeWidth": 2,
+          "x": 947,
+          "y": 354,
+          "w": 595,
+          "h": 351,
+          "keys": {
+            "rotation": [
+              {
+                "t": 0,
+                "v": -55
+              },
+              {
+                "t": 2.5,
+                "v": 22,
+                "ease": "linear"
+              }
+            ]
+          },
+          "enter": {
+            "type": "rise",
+            "duration": 0.36
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.22
+          }
+        }
+      ]
+    },
+    {
+      "name": "Geometry",
+      "id": "l3",
+      "clips": [
+        {
+          "id": "art0-3",
+          "start": 0,
+          "duration": 3,
+          "type": "shape",
+          "shape": "knot",
+          "name": "knot",
+          "x": 947,
+          "y": 354,
+          "w": 596,
+          "h": 596,
+          "fill": "#b6acff",
+          "finish": "chrome",
+          "lens": 4.4,
+          "keys": {
+            "yaw": [
+              {
+                "t": 0,
+                "v": -72
+              },
+              {
+                "t": 3,
+                "v": 67,
+                "ease": "linear"
+              }
+            ],
+            "tilt": [
+              {
+                "t": 0,
+                "v": -18
+              },
+              {
+                "t": 3,
+                "v": 19,
+                "ease": "linear"
+              }
+            ],
+            "light": [
+              {
+                "t": 0,
+                "v": -153
+              },
+              {
+                "t": 3,
+                "v": -57,
+                "ease": "linear"
+              }
+            ]
+          },
+          "enter": {
+            "type": "grow",
+            "duration": 0.42,
+            "ease": "outBack"
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.15
+          }
+        },
+        {
+          "id": "art1-3",
+          "start": 3,
+          "duration": 2.5,
+          "type": "shape",
+          "shape": "helix",
+          "name": "helix",
+          "x": 309,
+          "y": 354,
+          "w": 596,
+          "h": 596,
+          "fill": "#6dffdc",
+          "finish": "satin",
+          "lens": 4.4,
+          "keys": {
+            "yaw": [
+              {
+                "t": 0,
+                "v": 25
+              },
+              {
+                "t": 2.5,
+                "v": 348,
+                "ease": "linear"
+              }
+            ],
+            "tilt": [
+              {
+                "t": 0,
+                "v": -18
+              },
+              {
+                "t": 2.5,
+                "v": 19,
+                "ease": "linear"
+              }
+            ],
+            "light": [
+              {
+                "t": 0,
+                "v": -153
+              },
+              {
+                "t": 2.5,
+                "v": -57,
+                "ease": "linear"
+              }
+            ]
+          },
+          "enter": {
+            "type": "grow",
+            "duration": 0.42,
+            "ease": "outBack"
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.15
+          }
+        },
+        {
+          "id": "art2-3",
+          "start": 5.5,
+          "duration": 2.5,
+          "type": "shape",
+          "shape": "ribbon",
+          "name": "ribbon",
+          "x": 947,
+          "y": 354,
+          "w": 596,
+          "h": 596,
+          "fill": "#ffa384",
+          "finish": "chrome",
+          "lens": 4.4,
+          "keys": {
+            "yaw": [
+              {
+                "t": 0,
+                "v": 25
+              },
+              {
+                "t": 2.5,
+                "v": 348,
+                "ease": "linear"
+              }
+            ],
+            "tilt": [
+              {
+                "t": 0,
+                "v": -18
+              },
+              {
+                "t": 2.5,
+                "v": 19,
+                "ease": "linear"
+              }
+            ],
+            "light": [
+              {
+                "t": 0,
+                "v": -153
+              },
+              {
+                "t": 2.5,
+                "v": -57,
+                "ease": "linear"
+              }
+            ]
+          },
+          "enter": {
+            "type": "grow",
+            "duration": 0.42,
+            "ease": "outBack"
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.15
+          }
+        }
+      ]
+    },
+    {
+      "name": "Headlines",
+      "id": "l4",
+      "clips": [
+        {
+          "id": "headline0",
+          "start": 0,
+          "duration": 3,
+          "type": "text",
+          "text": "Orbital",
+          "x": 316,
+          "y": 325,
+          "w": 566,
+          "size": 144,
+          "weight": 800,
+          "font": "Segoe UI",
+          "tracking": -0.036,
+          "fill": "#f6f4ff",
+          "enter": {
+            "type": "letters",
+            "duration": 0.6
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.24
+          }
+        },
+        {
+          "id": "headline1",
+          "start": 3,
+          "duration": 2.5,
+          "type": "text",
+          "text": "Helix",
+          "x": 923,
+          "y": 325,
+          "w": 566,
+          "size": 144,
+          "weight": 800,
+          "font": "Segoe UI",
+          "tracking": -0.036,
+          "fill": "#f6f4ff",
+          "enter": {
+            "type": "letters",
+            "duration": 0.6
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.24
+          }
+        },
+        {
+          "id": "headline2",
+          "start": 5.5,
+          "duration": 2.5,
+          "type": "text",
+          "text": "Loop",
+          "x": 316,
+          "y": 325,
+          "w": 566,
+          "size": 144,
+          "weight": 800,
+          "font": "Segoe UI",
+          "tracking": -0.036,
+          "fill": "#f6f4ff",
+          "enter": {
+            "type": "letters",
+            "duration": 0.6
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "name": "Notes",
+      "id": "l5",
+      "clips": [
+        {
+          "id": "art0-5",
+          "start": 0,
+          "duration": 3,
+          "type": "text",
+          "text": "01     /     CONTINUOUS",
+          "x": 316,
+          "y": 445,
+          "w": 559,
+          "fill": "#b6acff",
+          "size": 22,
+          "font": "Consolas",
+          "weight": 500,
+          "tracking": 0.14,
+          "enter": {
+            "type": "rise",
+            "duration": 0.36
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.22
+          }
+        },
+        {
+          "id": "art1-5",
+          "start": 3,
+          "duration": 2.5,
+          "type": "text",
+          "text": "02     /     ASCENDING",
+          "x": 923,
+          "y": 445,
+          "w": 559,
+          "fill": "#6dffdc",
+          "size": 22,
+          "font": "Consolas",
+          "weight": 500,
+          "tracking": 0.14,
+          "enter": {
+            "type": "rise",
+            "duration": 0.36
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.22
+          }
+        },
+        {
+          "id": "art2-5",
+          "start": 5.5,
+          "duration": 2.5,
+          "type": "text",
+          "text": "03     /     INFINITE",
+          "x": 316,
+          "y": 445,
+          "w": 559,
+          "fill": "#ffa384",
+          "size": 22,
+          "font": "Consolas",
+          "weight": 500,
+          "tracking": 0.14,
+          "enter": {
+            "type": "rise",
+            "duration": 0.36
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.22
+          }
+        }
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "t": 0,
+      "label": "Orbital"
+    },
+    {
+      "t": 3,
+      "label": "Helix"
+    },
+    {
+      "t": 5.5,
+      "label": "Loop"
+    }
+  ]
+}

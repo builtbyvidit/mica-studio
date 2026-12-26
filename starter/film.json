@@ -1,0 +1,326 @@
+{
+  "mica": 1,
+  "name": "Wild North",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "background": "#121419",
+  "tracks": [
+    {
+      "id": "music",
+      "name": "Music",
+      "clips": [
+        {
+          "id": "score",
+          "type": "audio",
+          "src": "media/Horizon.wav",
+          "name": "Horizon",
+          "start": 0,
+          "duration": 24,
+          "fadeIn": 1,
+          "fadeOut": 2,
+          "volume": 0.68
+        }
+      ]
+    },
+    {
+      "id": "footage",
+      "name": "Footage",
+      "clips": [
+        {
+          "id": "shot0",
+          "type": "image",
+          "src": "media/01 - Highlands.jpg",
+          "start": 0,
+          "duration": 5,
+          "name": "Highlands",
+          "keys": {
+            "scale": [
+              {
+                "t": 0,
+                "v": 1
+              },
+              {
+                "t": 5,
+                "v": 1.09,
+                "ease": "linear"
+              }
+            ]
+          }
+        },
+        {
+          "id": "shot1",
+          "type": "image",
+          "src": "media/02 - First light.jpg",
+          "start": 5,
+          "duration": 3.5,
+          "name": "First light",
+          "keys": {
+            "scale": [
+              {
+                "t": 0,
+                "v": 1.09
+              },
+              {
+                "t": 3.5,
+                "v": 1,
+                "ease": "linear"
+              }
+            ]
+          }
+        },
+        {
+          "id": "shot2",
+          "type": "image",
+          "src": "media/03 - The crossing.jpg",
+          "start": 8.5,
+          "duration": 3.5,
+          "name": "The crossing",
+          "keys": {
+            "scale": [
+              {
+                "t": 0,
+                "v": 1
+              },
+              {
+                "t": 3.5,
+                "v": 1.09,
+                "ease": "linear"
+              }
+            ]
+          }
+        },
+        {
+          "id": "shot3",
+          "type": "image",
+          "src": "media/04 - Still water.jpg",
+          "start": 12,
+          "duration": 4.5,
+          "name": "Still water",
+          "keys": {
+            "scale": [
+              {
+                "t": 0,
+                "v": 1.09
+              },
+              {
+                "t": 4.5,
+                "v": 1,
+                "ease": "linear"
+              }
+            ]
+          }
+        },
+        {
+          "id": "shot4",
+          "type": "image",
+          "src": "media/05 - Base camp.jpg",
+          "start": 16.5,
+          "duration": 3.5,
+          "name": "Base camp",
+          "keys": {
+            "scale": [
+              {
+                "t": 0,
+                "v": 1
+              },
+              {
+                "t": 3.5,
+                "v": 1.09,
+                "ease": "linear"
+              }
+            ]
+          }
+        },
+        {
+          "id": "shot5",
+          "type": "image",
+          "src": "media/06 - Nightfall.jpg",
+          "start": 20,
+          "duration": 4,
+          "name": "Nightfall",
+          "keys": {
+            "scale": [
+              {
+                "t": 0,
+                "v": 1.09
+              },
+              {
+                "t": 4,
+                "v": 1,
+                "ease": "linear"
+              }
+            ]
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "name": "Titles",
+      "clips": [
+        {
+          "type": "text",
+          "id": "title0",
+          "start": 0,
+          "duration": 5,
+          "text": "Wild North",
+          "font": "Georgia",
+          "italic": true,
+          "weight": 400,
+          "fill": "#fffdf4",
+          "size": 125,
+          "y": "49%",
+          "enter": {
+            "type": "rise",
+            "duration": 0.7
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.5
+          }
+        },
+        {
+          "type": "text",
+          "id": "title1",
+          "start": 8.7,
+          "duration": 3.1,
+          "text": "Into the valley",
+          "font": "Georgia",
+          "italic": true,
+          "weight": 400,
+          "fill": "#fffdf4",
+          "size": 78,
+          "y": "49%",
+          "enter": {
+            "type": "rise",
+            "duration": 0.7
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.5
+          }
+        },
+        {
+          "type": "text",
+          "id": "title2",
+          "start": 20,
+          "duration": 3.8,
+          "text": "After dark",
+          "font": "Georgia",
+          "italic": true,
+          "weight": 400,
+          "fill": "#fffdf4",
+          "size": 90,
+          "y": "49%",
+          "enter": {
+            "type": "rise",
+            "duration": 0.7
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "name": "Overlays",
+      "clips": [
+        {
+          "id": "label0",
+          "type": "text",
+          "start": 0.4,
+          "duration": 4.5,
+          "y": "64%",
+          "text": "A  F I E L D  J O U R N A L",
+          "name": "A Field Journal",
+          "fill": "#fcfaf7",
+          "font": "Arial",
+          "weight": 700,
+          "size": 19,
+          "tracking": 0.13,
+          "enter": {
+            "type": "fade",
+            "duration": 0.45
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.45
+          }
+        },
+        {
+          "id": "label1",
+          "type": "text",
+          "start": 5.1,
+          "duration": 3,
+          "y": "82%",
+          "text": "0 1   /   T H E  R I D G E",
+          "name": "01  /  The Ridge",
+          "fill": "#fcfaf7",
+          "font": "Arial",
+          "weight": 700,
+          "size": 17,
+          "tracking": 0.13,
+          "enter": {
+            "type": "fade",
+            "duration": 0.45
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.45
+          }
+        },
+        {
+          "id": "label2",
+          "type": "text",
+          "start": 12.3,
+          "duration": 3.9,
+          "y": "82%",
+          "text": "0 2   /   T H E  L A K E",
+          "name": "02  /  The Lake",
+          "fill": "#fcfaf7",
+          "font": "Arial",
+          "weight": 700,
+          "size": 17,
+          "tracking": 0.13,
+          "enter": {
+            "type": "fade",
+            "duration": 0.45
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.45
+          }
+        },
+        {
+          "id": "label3",
+          "type": "text",
+          "start": 16.6,
+          "duration": 3.1,
+          "y": "82%",
+          "text": "0 3   /   C A M P",
+          "name": "03  /  Camp",
+          "fill": "#fcfaf7",
+          "font": "Arial",
+          "weight": 700,
+          "size": 17,
+          "tracking": 0.13,
+          "enter": {
+            "type": "fade",
+            "duration": 0.45
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.45
+          }
+        }
+      ]
+    }
+  ]
+}

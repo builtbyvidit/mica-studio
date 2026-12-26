@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.3.0"
+edition = "2021"
+
+[workspace.dependencies]
+mica-core = { path = "crates/core" }
+mica-draw = { path = "crates/draw" }
+mica-av = { path = "crates/av" }
+mica-speech = { path = "crates/speech" }
+mica-stock = { path = "crates/stock" }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tiny-skia = "0.12.0"
+cosmic-text = "0.19.0"
+tiny_http = "0.12.0"
+
+[profile.release]
+opt-level = 3
+lto = false
+codegen-units = 12
+panic = "unwind"
+strip = true
+
+[profile.dev]
+opt-level = 1
+[profile.dev.package."*"]
+opt-level = 3
+

@@ -1,0 +1,478 @@
+{
+  "mica": 1,
+  "name": "Nova",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "background": "#10101e",
+  "markers": [
+    {
+      "t": 0,
+      "label": "Arrival"
+    },
+    {
+      "t": 3,
+      "label": "Orbit"
+    },
+    {
+      "t": 6,
+      "label": "Afterglow"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "void",
+      "name": "Sky",
+      "clips": [
+        {
+          "id": "ink",
+          "type": "shape",
+          "shape": "rect",
+          "w": "100%",
+          "h": "100%",
+          "fill": "linear(125, #060619, #3a225e, #10152b)",
+          "duration": 9,
+          "name": "Indigo sky"
+        }
+      ]
+    },
+    {
+      "name": "Meridian",
+      "id": "orb0",
+      "clips": [
+        {
+          "id": "ellipse",
+          "type": "shape",
+          "shape": "ellipse",
+          "w": 1100,
+          "h": 325,
+          "rotation": -17,
+          "stroke": "#ccbffa77",
+          "strokeWidth": 1.3,
+          "fill": "transparent",
+          "duration": 9,
+          "name": "Meridian",
+          "keys": {
+            "rotation": [
+              {
+                "t": 0,
+                "v": -25
+              },
+              {
+                "t": 9,
+                "v": 9,
+                "ease": "inOut"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ecliptic",
+      "id": "orb1",
+      "clips": [
+        {
+          "id": "ellipse2",
+          "type": "shape",
+          "shape": "ellipse",
+          "w": 930,
+          "h": 540,
+          "rotation": 28,
+          "stroke": "#9ec3fa44",
+          "strokeWidth": 1.6,
+          "fill": "transparent",
+          "duration": 9,
+          "name": "Ecliptic",
+          "keys": {
+            "rotation": [
+              {
+                "t": 0,
+                "v": 34
+              },
+              {
+                "t": 9,
+                "v": -18,
+                "ease": "inOut"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Aurelia",
+      "id": "spheres0",
+      "clips": [
+        {
+          "id": "star1",
+          "name": "Aurelia",
+          "type": "shape",
+          "shape": "sphere",
+          "finish": "gold",
+          "tilt": -34,
+          "light": -132,
+          "x": "83%",
+          "y": "23%",
+          "w": 148,
+          "h": 148,
+          "duration": 9,
+          "keys": {
+            "x": [
+              {
+                "t": 0,
+                "v": "88%"
+              },
+              {
+                "t": 9,
+                "v": "65%",
+                "ease": "inOut"
+              }
+            ],
+            "light": [
+              {
+                "t": 0,
+                "v": -130
+              },
+              {
+                "t": 9,
+                "v": 140
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Umbra",
+      "id": "spheres1",
+      "clips": [
+        {
+          "id": "star2",
+          "name": "Umbra",
+          "type": "shape",
+          "shape": "torus",
+          "finish": "chrome",
+          "tilt": -21,
+          "yaw": 23,
+          "fill": "#ab90ff",
+          "x": "14%",
+          "y": "78%",
+          "w": 242,
+          "h": 242,
+          "duration": 9,
+          "keys": {
+            "yaw": [
+              {
+                "t": 0,
+                "v": 15
+              },
+              {
+                "t": 9,
+                "v": 298,
+                "ease": "linear"
+              }
+            ],
+            "tilt": [
+              {
+                "t": 0,
+                "v": -23
+              },
+              {
+                "t": 9,
+                "v": 29
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pearl",
+      "id": "spheres2",
+      "clips": [
+        {
+          "id": "star3",
+          "name": "Pearl",
+          "type": "shape",
+          "shape": "sphere",
+          "finish": "pearl",
+          "x": "16%",
+          "y": "25%",
+          "w": 57,
+          "h": 57,
+          "duration": 9,
+          "keys": {
+            "y": [
+              {
+                "t": 0,
+                "v": "28%"
+              },
+              {
+                "t": 9,
+                "v": "11%"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Halo",
+      "id": "spheres3",
+      "clips": [
+        {
+          "id": "star4",
+          "name": "Halo",
+          "type": "shape",
+          "shape": "sphere",
+          "finish": "chrome",
+          "x": "86%",
+          "y": "76%",
+          "fill": "#e6b3ff",
+          "w": 79,
+          "h": 79,
+          "duration": 9,
+          "keys": {
+            "y": [
+              {
+                "t": 0,
+                "v": "82%"
+              },
+              {
+                "t": 9,
+                "v": "53%"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "type3d",
+      "name": "3D lettering",
+      "clips": [
+        {
+          "id": "nova-title",
+          "type": "shape",
+          "shape": "lettering",
+          "lettering": "NOVA",
+          "typeface": "Arial Black",
+          "duration": 3,
+          "w": 1050,
+          "h": 1050,
+          "thickness": 0.067,
+          "finish": "pearl",
+          "fill": "#aea5ff",
+          "light": -125,
+          "tilt": -14,
+          "rotation": -4,
+          "enter": {
+            "type": "grow",
+            "duration": 0.62
+          },
+          "keys": {
+            "yaw": [
+              {
+                "t": 0,
+                "v": -74
+              },
+              {
+                "t": 1.2,
+                "v": -15,
+                "ease": "out"
+              },
+              {
+                "t": 2.55,
+                "v": 12,
+                "ease": "linear"
+              },
+              {
+                "t": 3,
+                "v": 80,
+                "ease": "in"
+              }
+            ],
+            "light": [
+              {
+                "t": 0,
+                "v": -200
+              },
+              {
+                "t": 3,
+                "v": -80
+              }
+            ]
+          }
+        },
+        {
+          "id": "nova-knot",
+          "type": "shape",
+          "shape": "knot",
+          "name": "Binary",
+          "start": 3,
+          "duration": 3,
+          "w": 585,
+          "h": 585,
+          "finish": "copper",
+          "tilt": -19,
+          "transition": {
+            "type": "lightLeak",
+            "duration": 0.48,
+            "ease": "linear"
+          },
+          "keys": {
+            "yaw": [
+              {
+                "t": 0,
+                "v": 10
+              },
+              {
+                "t": 3,
+                "v": 285,
+                "ease": "inOut"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nova-end",
+          "type": "shape",
+          "shape": "lettering",
+          "lettering": "NOVA",
+          "typeface": "Arial Black",
+          "start": 6,
+          "duration": 3,
+          "w": 950,
+          "h": 950,
+          "thickness": 0.05,
+          "finish": "gold",
+          "light": -160,
+          "tilt": -8,
+          "transition": {
+            "type": "glassTiles",
+            "duration": 0.66,
+            "ease": "linear"
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.67
+          },
+          "keys": {
+            "yaw": [
+              {
+                "t": 0,
+                "v": 42
+              },
+              {
+                "t": 3,
+                "v": -19,
+                "ease": "out"
+              }
+            ],
+            "light": [
+              {
+                "t": 0,
+                "v": -200
+              },
+              {
+                "t": 3,
+                "v": -99
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Titles",
+      "id": "words0",
+      "clips": [
+        {
+          "id": "label",
+          "type": "text",
+          "text": "M O T I O N     /     S T U D Y      0 3",
+          "size": 23,
+          "font": "Consolas",
+          "fill": "#dad1fc",
+          "weight": 400,
+          "x": "50%",
+          "y": "13%",
+          "duration": 9,
+          "enter": {
+            "type": "letters",
+            "duration": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chapters",
+      "id": "chapters",
+      "clips": [
+        {
+          "id": "line1",
+          "type": "text",
+          "text": "I     /     A R R I V A L",
+          "size": 22,
+          "font": "Segoe UI",
+          "fill": "#ffe4bf",
+          "weight": 600,
+          "x": "50%",
+          "y": "85%",
+          "duration": 3,
+          "enter": {
+            "type": "rise",
+            "duration": 0.86
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.25
+          }
+        },
+        {
+          "id": "line2",
+          "type": "text",
+          "text": "I I     /     O R B I T",
+          "size": 22,
+          "font": "Segoe UI",
+          "fill": "#ffe4bf",
+          "weight": 600,
+          "x": "50%",
+          "y": "85%",
+          "start": 3,
+          "duration": 3,
+          "enter": {
+            "type": "rise",
+            "duration": 0.6
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.25
+          }
+        },
+        {
+          "id": "line3",
+          "type": "text",
+          "text": "I I I     /     A F T E R G L O W",
+          "size": 22,
+          "font": "Segoe UI",
+          "fill": "#ffe4bf",
+          "weight": 600,
+          "x": "50%",
+          "y": "85%",
+          "start": 6,
+          "duration": 3,
+          "enter": {
+            "type": "rise",
+            "duration": 0.6
+          },
+          "exit": {
+            "type": "fade",
+            "duration": 0.25
+          }
+        }
+      ]
+    }
+  ]
+}
